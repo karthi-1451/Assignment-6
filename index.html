@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MakeYourTrip</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f0f8ff;
+    }
+    .plane {
+  position: absolute;
+}
+@keyframes fly {
+  0% {
+    transform: translateX(-100px);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+.plane {
+  animation: fly 10s linear infinite;
+}
+
+    header {
+        background: #0077b6;
+        color: white;
+        padding-top: 30px;
+        padding-bottom: 5px;
+        text-align: center;
+        position: relative;
+    }
+
+    .plane {
+        position: absolute;
+        top: 2px;
+        left: 0;
+    }
+
+    .card {
+        background: white;
+        width: 300px;
+        height: 400px;
+        border-radius: 12px;
+        
+    }
+    .card img {
+        width: 100%;
+        height: 300px;
+        border-radius: 12px 12px 0 0;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        margin: 10px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: #555;
+    }
+
+    .plane img {
+        height: 50px;
+    }
+    .card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        justify-content: center;
+        max-width: 1000px;
+        margin: auto;
+        
+    }
+    @media (max-width: 768px) {
+  .container {
+    display: grid;
+    grid-template-columns: 300px;
+    justify-content: center;}
+ 
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="plane"><img src="plane_img.png"></div>
+    <h1>MakeYourTrip - Explore Hill Stations</h1>
+</header>
+<br>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Manali">
+        <h3>Manali</h3>
+        <p>Snowy mountains, adventure sports, and scenic beauty of Himachal</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ooty">
+        <h3>Ooty</h3>
+        <p>Beautiful tea gardens and cool climate in Tamil Nadu</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?q=80&w=2076&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Darjeeling">
+        <h3>Darjeeling</h3>
+        <p>Famous for tea plantations and views of Kanchenjunga</p>
+    </div>
+
+</div>
+
+</body>
+</html>
